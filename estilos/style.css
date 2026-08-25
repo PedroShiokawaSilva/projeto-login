@@ -6,3 +6,41 @@
     Verde: #49a09d
     Lilás: #5f2c82    
 */
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1#login{
+    text-align: center;
+    
+}
+
+#imagem{
+    display: flex;
+    flex-direction: row;
+    width: 400px;
+    height: 200px;
+    border-radius: 12px;
+    overflow: hidden;
+    
+}
+
+body,html{
+    background: linear-gradient(to top, #49a09d,#5f2c82);
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    overflow-y: hidden;
+}
+
+main{
+    background-color: white;
+    border-radius: 10px;
+    padding: 50px;
+    margin: 100px;
+    margin-top: 300px;
+    text-align: center;
+}
+#login {
+  display: flex;
+  flex-direction: row; /* desktop: lado a lado */
+}
